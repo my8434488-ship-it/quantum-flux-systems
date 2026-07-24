@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "method": "GET",
+      "path": "/api/features",
+      "auth": false,
+      "purpose": "Get overview of core advanced AI companion features for display on landing page.",
+      "request_body": "",
+      "response": "{ \"features\": [ { \"name\": \"Cognitive Mirroring\", \"description\": \"Understands, reflects, and adapts to user cognitive patterns in conversation.\" }, { \"name\": \"Emotional Bonding\", \"description\": \"Forms a supportive, nuanced relationship, learning from your emotional responses.\" }, { \"name\": \"Adaptive Communication\", \"description\": \"Dynamically adjusts conversation flow and style to match user preferences.\" }, { \"name\": \"Self-Awareness\", \"description\": \"Maintains a persistent, evolving self-model for high contextual relevance.\" } ] }"
+    }
+  ]
+}

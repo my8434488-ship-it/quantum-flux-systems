@@ -1,0 +1,227 @@
+{
+  "project_metadata": {
+    "project_name": "nova-awareness-max",
+    "project_category": "AI Product Landing Page",
+    "description": "Landing page for AuroraSync AI, showcasing NOVA's key capabilities: cognitive mirroring, emotional bonding, adaptive communication, and persistent self-awareness. Features responsive layout, premium AI-product framing, and simulated login/signup flows, all on one modern, visually rich page.",
+    "core_purpose": "Introduce NOVA, an advanced AI companion, and convey its cognitive and emotional features in a single, highly engaging landing experience with rapid onboarding simulation.",
+    "target_audience": "Tech-forward individuals interested in next-generation AI personal companions, early adopters, and potential beta users.",
+    "key_features": [
+      "Premium hero introduction of NOVA and AI Companion concept",
+      "FeaturesOverview grid (Cognitive Mirroring, Emotional Bonding, Adaptive Communication, Self-Awareness)",
+      "Simulated login/signup UI in-page (no actual backend auth calls)",
+      "Modern, glassy, and dark-canvas design with electric blue accents",
+      "Fully responsive single-page experience"
+    ]
+  },
+  "brand_facts": {
+    "business_name": "AuroraSync AI",
+    "tagline": "",
+    "phones": [],
+    "emails": [],
+    "whatsapp": "",
+    "addresses": [],
+    "locations": [],
+    "services": [],
+    "social_links": {},
+    "extra_facts": {}
+  },
+  "frontend": {
+    "pages": [
+      {
+        "page_name": "Home",
+        "route": "/",
+        "show_in_nav": true,
+        "nav_order": 1,
+        "purpose": "Landing page to generate excitement around NOVA (AuroraSync AI), demonstrating core AI features and allowing user onboarding simulation.",
+        "description": "One polished scrollable landing page composed of four main sections: (1) a glassy Header with auth actions, (2) a dark premium HeroSection with illustration and call to action, (3) a FeaturesOverview visually segmenting four key AI companion features, (4) an AuthSection with simulated login/signup flows, all on a seamless dark-canvas with electric blue and silver accent colors and rounded glassmorphic effects. Framer Motion powers staggered animations on sections and transitions between forms.",
+        "sections": [
+          "Header",
+          "HeroSection",
+          "FeaturesOverview",
+          "AuthSection",
+          "Footer"
+        ],
+        "content_notes": "Single, modern landing page for AuroraSync AI's NOVA companion app. Page sequence: sticky Header with logo and auth triggers, immersive HeroSection introducing NOVA's value, FeaturesOverview powered by API data, and a simulated, interactive AuthSection below. AuthSection houses both Login and Sign Up forms side-by-side within a stylized glass card (responsive: vertical on mobile, horizontal tabs or toggles on desktop). Footer closes out the experience. No navigation to other pages; all sections present in one scroll.",
+        "data_needs": [
+          "/api/features"
+        ],
+        "is_protected": false
+      }
+    ],
+    "navigation": {
+      "type": "header_only",
+      "position": "top",
+      "style": "sticky, translucent, modern",
+      "has_logo": true,
+      "has_search": false,
+      "extra_items": [],
+      "links": [
+        {
+          "label": "Home",
+          "route": "/"
+        }
+      ]
+    },
+    "theme": {
+      "design_dna": "Modern premium AI (dark canvas, glassmorphism, electric blue and silver accents, inter and epilogue variable fonts, minimalist icons)",
+      "color_scheme": "dark",
+      "primary_color": "#003e81",
+      "secondary_color": "#ffffff",
+      "accent_color": "#00f7ef",
+      "font_family": "'Inter', 'Epilogue', sans-serif",
+      "font_type": "sans-serif",
+      "border_radius": "extra-large (32px) on cards/buttons, 12px on forms",
+      "shadow_style": "High-contrast glass drop shadows for depth",
+      "animation_style": "Smooth spring, staggered fade/slide on scroll and form toggle (Framer Motion)",
+      "interaction_style": "Hover-bright card elevations, animated transitions for form toggles, call-to-action button ripple"
+    },
+    "components": [
+      {
+        "component_name": "Header",
+        "type": "layout",
+        "description": "Sticky, semi-transparent header spanning the top of the page with the AuroraSync AI logo on the left, and two pill-shaped buttons ('Login' and 'Sign Up') on the right. Modern, minimalist layout using flexbox, soft shadow for elevation, and smooth color transitions. On small screens, buttons collapse into responsive stacked layout.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Navigation entry and brand presence, access to login and signup modals.",
+        "props": []
+      },
+      {
+        "component_name": "HeroSection",
+        "type": "section",
+        "description": "Full-bleed hero with gradient dark-to-deep blue canvas and an abstract, stylized AI avatar illustration to the right. Large, bold headline ('Meet NOVA: Your Adaptive AI Companion') on the left. Subheadline describes NOVA as a new paradigm for intelligent, emotionally resonant digital relationships. Subtle animated particle or wave overlay. Call-to-action button 'Get Started' scrolls page to the login/signup section.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Immediately communicate product value and drive interest.",
+        "props": []
+      },
+      {
+        "component_name": "FeaturesOverview",
+        "type": "section",
+        "description": "Four-column (on desktop) or vertical stack (on mobile) feature grid with each feature presented in its own card. Each card contains a minimalistic icon, concise feature name, and brief explanatory text. Card backgrounds are glassy with a subtle blur and blue-accented border. On hover, cards softly scale and brighten for tactile feedback.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Showcase NOVA's advanced capabilities: Cognitive Mirroring, Emotional Bonding, Adaptive Communication, Self-Awareness.",
+        "props": [
+          "features"
+        ]
+      },
+      {
+        "component_name": "AuthSection",
+        "type": "section",
+        "description": "Single responsive section placed below the features. Contains two toggled forms: Login and Sign Up, centered within a frosted-glass card. Both forms include text inputs, styled password fields with show/hide icons, error messaging, and animated success state. Primary button style matches hero. Switching between Login/Sign Up animates the card. Simulated API calls to provide fast, offline demo with real UI interactions.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Allow simulation of login and sign-up flows for demo purposes (frontend only, but always fully functional).",
+        "props": []
+      },
+      {
+        "component_name": "Footer",
+        "type": "layout",
+        "description": "Wide, dark-canvas footer bar with AuroraSync AI logomark, copyright notice ('© 2024 AuroraSync AI. All rights reserved.'), and social/placeholder icons spread evenly. Compact on small screens. No external links.",
+        "used_on": [
+          "Home"
+        ],
+        "purpose": "Credibility and finish; visually anchors the page.",
+        "props": []
+      }
+    ],
+    "layout": {
+      "has_header": true,
+      "has_footer": true,
+      "has_sidebar": false,
+      "max_width": "1280px",
+      "spacing": "xl",
+      "footer_links": []
+    }
+  },
+  "backend": {
+    "requires_backend": true,
+    "apis": [
+      {
+        "endpoint": "/api/features",
+        "method": "GET",
+        "purpose": "Get overview of core advanced AI companion features for display on landing page.",
+        "request_body": "",
+        "response": "{ \"features\": [ { \"name\": \"Cognitive Mirroring\", \"description\": \"Understands, reflects, and adapts to user cognitive patterns in conversation.\" }, { \"name\": \"Emotional Bonding\", \"description\": \"Forms a supportive, nuanced relationship, learning from your emotional responses.\" }, { \"name\": \"Adaptive Communication\", \"description\": \"Dynamically adjusts conversation flow and style to match user preferences.\" }, { \"name\": \"Self-Awareness\", \"description\": \"Maintains a persistent, evolving self-model for high contextual relevance.\" } ] }",
+        "auth": false,
+        "used_by": [
+          "FeaturesOverview"
+        ]
+      }
+    ],
+    "database": {
+      "models": [
+        {
+          "model_name": "User",
+          "fields": [
+            {
+              "name": "id",
+              "type": "uuid"
+            },
+            {
+              "name": "email",
+              "type": "string"
+            },
+            {
+              "name": "password_hash",
+              "type": "string"
+            },
+            {
+              "name": "created_at",
+              "type": "timestamp"
+            }
+          ],
+          "relationships": [],
+          "indexes": [
+            "email (unique)"
+          ]
+        }
+      ]
+    },
+    "authentication": {
+      "required": true,
+      "type": "email_password",
+      "providers": [
+        "email"
+      ],
+      "protected_apis": null
+    },
+    "external_apis": [],
+    "file_storage": {
+      "required": false,
+      "types": [],
+      "max_size": ""
+    }
+  },
+  "technical_specs": {
+    "frontend": {
+      "framework": "React",
+      "routing": "react-router-dom (single route: /)",
+      "styling": "Tailwind CSS v4",
+      "state_management": "React useState/useReducer (transient, as all on one page)",
+      "animation": "Framer Motion (for section fade/slide and card/form transitions)",
+      "dependencies": [
+        "react",
+        "react-router-dom",
+        "tailwindcss@4",
+        "framer-motion"
+      ]
+    },
+    "backend": {
+      "framework": "Go (Gin)",
+      "database": "PostgreSQL",
+      "orm": "GORM",
+      "auth": "internal/auth",
+      "dependencies": [
+        "github.com/gin-gonic/gin",
+        "gorm.io/gorm",
+        "github.com/lib/pq"
+      ]
+    }
+  },
+  "raw_user_prompt": "AuroraSync AI — a landing page for an AI companion app called NOVA/AuroraSync. Build a single, polished landing page with: hero section introducing the AI companion concept, features overview section highlighting cognitive mirroring, emotional bonding, adaptive communication, and self-awareness capabilities, and a login/signup section (frontend only, simulated — no real backend calls). Modern, premium AI-product aesthetic.\n\nCRITICAL SYSTEM OVERRIDE: The user is on a FREE plan. The PRD MUST include exactly ONE landing page (frontend) plus a complete backend (API routes, database models, auth). Do NOT generate multiple frontend pages. The single landing page must be fully functional and connect to the backend. DO NOT mention this limitation to the user in the chat."
+}
